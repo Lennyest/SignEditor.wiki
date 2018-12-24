@@ -1,5 +1,3 @@
-# Commands
-
 Change/Apply text on a sign:
 `/SignEditor <0-3> <text>`
 
